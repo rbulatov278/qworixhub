@@ -1,0 +1,75 @@
+<resources>
+    <string name="app_name">Qorix Task Manager</string>
+
+
+    <string name="login_hint">Логин</string>
+    <string name="password_hint">Пароль</string>
+    <string name="btn_login">Войти</string>
+    <string name="error_empty_fields">Заполните все поля</string>
+    <string name="error_invalid_credentials">Неверный логин или пароль</string>
+
+
+    <string name="nav_tasks">Задачи</string>
+    <string name="nav_settings">Настройки</string>
+
+
+    <string name="tasks_title">Мои задачи</string>
+    <string name="btn_add_task">+ Новая задача</string>
+    <string name="btn_notifications">Уведомления</string>
+    <string name="btn_export_csv">Экспорт CSV</string>
+    <string name="no_tasks">Нет задач</string>
+
+
+    <string name="task_title">Название задачи</string>
+    <string name="task_description">Описание</string>
+    <string name="task_service">Услуга</string>
+    <string name="task_employee">Сотрудник</string>
+    <string name="task_client">Клиент</string>
+    <string name="task_deadline">Срок выполнения</string>
+    <string name="task_progress">Прогресс выполнения</string>
+    <string name="btn_save">Сохранить</string>
+    <string name="btn_cancel">Отмена</string>
+    <string name="btn_edit">Редактировать</string>
+    <string name="btn_history">История изменений</string>
+
+
+    <string name="notifications_title">Уведомления</string>
+    <string name="no_notifications">Нет уведомлений за последнюю неделю</string>
+
+
+    <string name="settings_title">Настройки</string>
+    <string name="profile_info">Информация о профиле</string>
+    <string name="edit_profile">Редактировать профиль</string>
+    <string name="notifications_settings">Настройки уведомлений</string>
+    <string name="reminders_settings">Напоминания</string>
+    <string name="btn_logout">Выйти из аккаунта</string>
+
+
+    <string name="history_title">История изменений</string>
+    <string name="no_history">История пуста</string>
+
+
+    <string name="error_empty_title">Введите название задачи</string>
+    <string name="error_empty_deadline">Выберите срок выполнения</string>
+    <string name="error_past_deadline">Срок не может быть в прошлом</string>
+
+
+    <string name="success_task_created">Задача создана</string>
+    <string name="success_task_updated">Задача обновлена</string>
+    <string name="success_exported">Данные экспортированы</string>
+
+
+    <string-array name="services_array">
+        <item>Разработка</item>
+        <item>Продвижение</item>
+        <item>Обслуживание</item>
+        <item>Доработка</item>
+        <item>Корпоративный сайт</item>
+        <item>SEO оптимизация</item>
+        <item>Контекстная реклама</item>
+        <item>Интернет-магазин</item>
+        <item>Одностраничный сайт</item>
+        <item>Реклама в Авито</item>
+        <item>Сайт-каталог</item>
+    </string-array>
+</resources>

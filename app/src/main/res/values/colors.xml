@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="purple_primary">#9575CD</color>
+    <color name="purple_primary_dark">#7E57C2</color>
+    <color name="purple_accent">#B39DDB</color>
+    <color name="purple_light">#EDE7F6</color>
+    <color name="purple_extra_light">#F3E5F5</color>
+
+
+    <color name="purple_medium">#B39DDB</color>
+    <color name="purple_soft">#D7BDE2</color>
+
+    <color name="text_black">#2C2C2C</color>
+
+    <color name="text_primary">#2C2C2C</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_white">#FFFFFF</color>
+    <color name="text_hint">#9E9E9E</color>
+
+
+    <color name="primary">#9575CD</color>
+    <color name="input_bg">#F5F5F5</color>
+    <color name="background_main">#FAFAFA</color>
+    <color name="background_card">#FFFFFF</color>
+    <color name="background_input">#F5F5F5</color>
+
+
+    <color name="border_light">#E0E0E0</color>
+    <color name="border_dark">#BDBDBD</color>
+
+
+    <color name="error">#D32F2F</color>
+    <color name="success">#388E3C</color>
+    <color name="warning">#F57C00</color>
+    <color name="info">#1976D2</color>
+
+
+    <color name="nav_inactive">#FFFFFF</color>
+    <color name="nav_active">#9575CD</color>
+
+
+    <color name="progress_low">#EF9A9A</color>
+    <color name="progress_medium">#FFF59D</color>
+    <color name="progress_high">#A5D6A7</color>
+    <color name="purple_200">#CE93D8</color>
+    <color name="purple_500">#9C27B0</color>
+    <color name="purple_700">#7B1FA2</color>
+    <color name="teal_200">#80CBC4</color>
+    <color name="teal_700">#00796B</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+
+</resources>

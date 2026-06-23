@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "537281376898",
+    "firebase_url": "https://qorixtaskmanager-default-rtdb.firebaseio.com",
+    "project_id": "qorixtaskmanager",
+    "storage_bucket": "qorixtaskmanager.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:537281376898:android:e1915236996a8671e07a9b",
+        "android_client_info": {
+          "package_name": "com.qorix.taskmanager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB2EXOB6PPVjU8O5wfbJJ9oLSiV24wHkXA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
